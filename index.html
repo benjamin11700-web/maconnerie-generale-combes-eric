@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Maçonnerie Générale Combes Eric</title>
-<meta name="claude:search" content="Site vitrine animé d'une entreprise de maçonnerie générale à Portel-des-Corbières : travaux neufs et rénovation, toiture, façade, plâtrerie, carrelage et sanitaires. On y parcourt les services, une galerie de chantiers filtrable avec visionneuse, un comparatif avant/après à faire glisser et un formulaire de demande de devis. Look ocre doré et terracotta, grandes photos de chantier, animations au défilement.">
-<meta name="description" content="Maçonnerie Générale Combes Eric — tous travaux neufs et rénovations à Portel-des-Corbières (11490). Devis : 06 50 62 24 42.">
+<meta name="claude:search" content="Site vitrine animé d'une entreprise de maçonnerie générale à Portel-des-Corbières : travaux neufs et rénovation depuis 2004 avec assurance décennale, toiture, façade, plâtrerie, carrelage et sanitaires. On y parcourt les services, une galerie de chantiers filtrable avec visionneuse, un comparatif avant/après à faire glisser et un formulaire de demande de devis. Look ocre doré et terracotta, grandes photos de chantier, animations au défilement.">
+<meta name="description" content="Maçonnerie Générale Combes Eric — tous travaux neufs et rénovations depuis 2004 à Portel-des-Corbières (11490), assurance décennale. Devis : 06 50 62 24 42.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -75,6 +75,8 @@ nav .btn{min-height:44px;padding:0 18px;margin-left:8px}
 @keyframes kb{0%{transform:scale(1.18) translate(2%,1%)}40%{transform:scale(1.02) translate(-1%,-1%)}100%{transform:scale(1.02)}}
 #accueil::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(25,18,13,.55) 0%,rgba(25,18,13,.25) 40%,rgba(25,18,13,.88) 100%)}
 .hero{position:relative;z-index:1}
+.hero .t2{margin-left:8px;background:rgba(194,80,44,.85);border-color:#e0754f;color:#fff}
+.hero .tag svg{width:16px;height:16px}
 .hero .tag{display:inline-flex;align-items:center;gap:10px;background:rgba(25,18,13,.6);border:1px solid rgba(201,154,88,.6);padding:6px 14px;border-radius:40px;font-weight:600;font-size:15px;color:#f2d6a8}
 .hero h1{font-size:clamp(48px,9vw,112px);margin:20px 0 18px;max-width:13ch}
 .hero h1 span{display:block;overflow:hidden}
@@ -99,20 +101,41 @@ nav .btn{min-height:44px;padding:0 18px;margin-left:8px}
  </div>
  <div class="wrap hero">
   <span class="tag"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Portel-des-Corbières · Aude (11)</span>
+  <span class="tag t2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>Garantie décennale</span>
   <h1><span><i>Tous travaux neufs</i></span><span><i>et rénovations</i></span></h1>
-  <p>Maçonnerie, toiture, façade, plâtrerie, carrelage et salles d'eau : un seul artisan pour mener votre chantier de A à Z, proprement.</p>
+  <p>Artisan depuis 2004. Maçonnerie, toiture, façade, plâtrerie, carrelage et salles d'eau : un seul artisan pour mener votre chantier de A à Z, proprement.</p>
   <div class="cta">
    <a class="btn p" href="#contact">Demander un devis gratuit</a>
    <a class="btn o" href="tel:+33650622442">06 50 62 24 42</a>
   </div>
   <div class="facts">
    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m4 12 5 5L20 6"/></svg>Devis gratuit</div>
-   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m4 12 5 5L20 6"/></svg>Neuf &amp; rénovation</div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m4 12 5 5L20 6"/></svg>Depuis 2004</div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m4 12 5 5L20 6"/></svg>Assurance décennale</div>
    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m4 12 5 5L20 6"/></svg>Particuliers &amp; professionnels</div>
   </div>
  </div>
  <a class="scrolly" href="#services" aria-label="Descendre vers les services"></a>
 </section>
+
+<!-- ======= CONFIANCE ======= -->
+<style>
+.trust{background:var(--gold);color:var(--deep);padding:clamp(40px,6vw,64px) 0}
+.trust .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+@media(max-width:760px){.trust .wrap{grid-template-columns:minmax(0,1fr)}}
+.tc{display:flex;gap:22px;align-items:center;background:rgba(255,255,255,.28);border-radius:8px;padding:clamp(20px,3vw,30px)}
+.tc .big{flex:none;width:clamp(96px,12vw,128px);height:clamp(96px,12vw,128px);border-radius:50%;background:var(--deep);color:#f2d6a8;display:grid;place-items:center;text-align:center;font:800 clamp(30px,4vw,40px)/1 "Barlow Condensed",sans-serif}
+.tc .big small{display:block;font:600 14px Barlow,sans-serif;color:#e8ddd0;margin-top:4px}
+.tc .big svg{width:52%;height:52%}
+.tc h3{font-size:clamp(26px,3vw,32px);margin:0 0 6px}
+.tc p{margin:0;font-size:17px}
+</style>
+<div class="trust">
+ <div class="wrap">
+  <div class="tc" data-r><div class="big"><span><span id="yrs">20</span><small>ans</small></span></div><div><h3>À votre service depuis 2004</h3><p>Plus de vingt ans de chantiers, en neuf comme en rénovation, pour les particuliers et les professionnels.</p></div></div>
+  <div class="tc" data-r style="--d:.12s"><div class="big"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div><div><h3>Assurance décennale</h3><p>Nos ouvrages sont couverts par une assurance décennale : vous construisez et rénovez l'esprit tranquille.</p></div></div>
+ </div>
+</div>
 
 <!-- ======= MUR QUI SE MONTE ======= -->
 <style>
@@ -133,7 +156,7 @@ nav .btn{min-height:44px;padding:0 18px;margin-left:8px}
 </style>
 <div class="mur">
  <div class="wrap">
-  <div data-r><h2>Du premier parpaing <em>à la dernière tuile</em></h2><p>Fondations, murs, charpente couverte, finitions : on monte votre projet rang après rang, sans rien laisser au hasard.</p></div>
+  <div data-r><h2>Du premier parpaing <em>à la dernière tuile</em></h2><p>Depuis 2004, fondations, murs, charpente couverte, finitions : on monte votre projet rang après rang, sans rien laisser au hasard.</p></div>
   <div><div class="wall" id="wall" aria-hidden="true"></div><div class="wall-lab"><span>Gros œuvre</span><span>Toiture</span></div></div>
  </div>
 </div>
@@ -274,7 +297,7 @@ textarea{min-height:120px;resize:vertical}
  <div class="wrap ct">
   <div data-r>
    <h2>Parlons de votre projet</h2>
-   <p class="lead">Décrivez vos travaux en quelques lignes : nous revenons vers vous pour organiser une visite et établir un devis gratuit.</p>
+   <p class="lead">Décrivez vos travaux en quelques lignes : nous revenons vers vous pour organiser une visite et établir un devis gratuit. Entreprise fondée en 2004, assurée en décennale.</p>
    <div class="coord">
     <a href="tel:+33650622442"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></i>06 50 62 24 42</a>
     <a href="mailto:ericcombes4@gmail.com"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></i>ericcombes4@gmail.com</a>
@@ -308,7 +331,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold)}
   <img src="img/logo.jpg" alt="Logo Maçonnerie Générale Combes Eric">
   <div>
    <p style="margin:0 0 6px;color:#fff;font-weight:600">Maçonnerie Générale Combes Eric</p>
-   <p style="margin:0">Tous travaux neufs et rénovations · 11490 Portel-des-Corbières</p>
+   <p style="margin:0">Tous travaux neufs et rénovations depuis 2004 · Assurance décennale · 11490 Portel-des-Corbières</p>
    <p style="margin:6px 0 0"><a href="tel:+33650622442">06 50 62 24 42</a> · <a href="mailto:ericcombes4@gmail.com">ericcombes4@gmail.com</a></p>
   </div>
   <p style="margin:0;font-size:13px">© <span id="yr"></span> Combes Eric · Site réalisé par BVCréasite</p>
@@ -438,6 +461,9 @@ $('#form').addEventListener('submit',e=>{
 });
 
 $('#yr').textContent=new Date().getFullYear();
+const yN=new Date().getFullYear()-2004,yEl=$('#yrs');yEl.textContent=yN;
+const yIO=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;yIO.disconnect();if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1400);yEl.textContent=Math.round(yN*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)},{threshold:.6});
+yIO.observe(yEl);
 }
 </script>
 </body>
